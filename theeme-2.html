@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тема 2. Финансовая подушка безопасности</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .theory h2 {
+        color: #1e293b;
+        margin-top: 25px;
+        font-size: 20px;
+      }
+      .theory ul {
+        padding-left: 20px;
+      }
+      .theory li {
+        margin-bottom: 8px;
+      }
+      .highlight-box {
+        background-color: #f0f7ff;
+        border-left: 4px solid #0066cc;
+        padding: 15px 20px;
+        margin: 20px 0;
+        border-radius: 0 8px 8px 0;
+      }
+      .question label {
+        display: block;
+        padding: 8px 12px;
+        margin: 5px 0;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+      .question label:hover {
+        background-color: #f1f5f9;
+      }
+      .nav-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+      }
+      .next-btn {
+        text-decoration: none;
+        background-color: #28a745;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        font-weight: 500;
+      }
+      .next-btn:hover {
+        background-color: #218838;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a href="index.html" class="back-link">← Вернуться к списку тем</a>
+
+      <!-- Блок теории -->
+      <article class="theory">
+        <h1>Тема 2. Финансовая подушка безопасности</h1>
+        <p>
+          <strong>Финансовая подушка безопасности</strong> — это
+          неприкосновенный запас денег на случай непредвиденных жизненных
+          ситуаций: потери работы, болезни, срочного ремонта автомобиля или
+          переезда. Она позволяет спокойно решить проблему, не залезая в дорогие
+          кредиты.
+        </p>
+
+        <h2>1. Сколько денег нужно отложить?</h2>
+        <p>
+          Оптимальный размер резервного фонда составляет
+          <strong>от 3 до 6 ваших ежемесячных обязательных расходов</strong>.
+          Обратите внимание: считать нужно не от текущей зарплаты, а именно от
+          базовых трат (еда, жилье, связь, лекарства).
+        </p>
+        <ul>
+          <li>
+            <strong>Пример:</strong> Если на обязательные нужды у вас уходит 40
+            000 ₽ в месяц, комфортная подушка безопасности составит от 120 000 ₽
+            до 240 000 ₽.
+          </li>
+          <li>
+            Начните с малого: поставьте первую цель накопить хотя бы 1 месячный
+            расход, а затем постепенно увеличивайте запас.
+          </li>
+        </ul>
+
+        <h2>2. Где правильно хранить резерв?</h2>
+        <p>
+          К финансовой подушке предъявляются два главных требования:
+          <strong>надежность</strong> и
+          <strong>быстрый доступ (ликвидность)</strong>. Деньги не должны
+          обесцениваться, но вы должны иметь возможность снять их в любой день
+          без потери процентов.
+        </p>
+        <ul>
+          <li>
+            <strong>Подходят:</strong> Накопительный счет с ежедневным или
+            ежемесячным начислением процентов, краткосрочный банковский вклад с
+            возможностью частичного снятия.
+          </li>
+          <li>
+            <strong>Не подходят:</strong> Акции, криптовалюта и недвижимость (их
+            цена может упасть в тот момент, когда срочно понадобятся деньги), а
+            также наличные дома (их съедает инфляция).
+          </li>
+        </ul>
+
+        <div class="highlight-box">
+          <strong>Государственная защита:</strong> В России все вклады и
+          накопительные счета физических лиц застрахованы в Агентстве по
+          страхованию вкладов (АСВ) на сумму до <strong>1 400 000 ₽</strong> в
+          одном банке. Если сумма больше — разделите ее между разными банками.
+        </div>
+      </article>
+
+      <!-- Блок теста -->
+      <section class="quiz-box">
+        <h2>Тест по теме 2</h2>
+        <p>
+          Ответьте правильно на все 3 вопроса, чтобы тема засчиталась как
+          пройденная.
+        </p>
+
+        <form id="quiz-form" data-topic="theeme2">
+          <div class="question">
+            <p>
+              <strong
+                >1. Какой размер финансовой подушки безопасности считается
+                оптимальным?</strong
+              >
+            </p>
+            <label
+              ><input type="radio" name="q1" value="0" /> 10% от годового
+              дохода</label
+            >
+            <label
+              ><input type="radio" name="q1" value="1" /> Сумма обязательных
+              расходов за 3–6 месяцев</label
+            >
+            <label
+              ><input type="radio" name="q1" value="0" /> Ровно одна месячная
+              зарплата</label
+            >
+          </div>
+
+          <div class="question">
+            <p>
+              <strong
+                >2. Где лучше всего хранить финансовую подушку
+                безопасности?</strong
+              >
+            </p>
+            <label
+              ><input type="radio" name="q2" value="0" /> В акциях и
+              криптовалюте для максимального дохода</label
+            >
+            <label
+              ><input type="radio" name="q2" value="0" /> Наличными дома в
+              шкафу</label
+            >
+            <label
+              ><input type="radio" name="q2" value="1" /> На накопительном счете
+              или вкладе с быстрым доступом к деньгам</label
+            >
+          </div>
+
+          <div class="question">
+            <p>
+              <strong
+                >3. На какую максимальную сумму в одном банке застрахованы
+                вклады и счета физических лиц в России (АСВ)?</strong
+              >
+            </p>
+            <label
+              ><input type="radio" name="q3" value="0" /> 700 000 рублей</label
+            >
+            <label
+              ><input type="radio" name="q3" value="1" /> 1 400 000
+              рублей</label
+            >
+            <label
+              ><input type="radio" name="q3" value="0" /> 5 000 000
+              рублей</label
+            >
+          </div>
+
+          <button type="submit" class="btn">Проверить ответы</button>
+        </form>
+
+        <div id="result" class="result-message"></div>
+      </section>
+
+      <!-- Нижняя навигация -->
+      <div class="nav-footer">
+        <a href="theeme-1.html" class="back-link">← Тема 1</a>
+        <a href="theeme-3.html" class="next-btn">Следующая тема →</a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

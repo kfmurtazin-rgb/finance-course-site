@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Курс по финансовой грамотности</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .topic-list {
+        list-style: none;
+        padding: 0;
+        margin: 25px 0;
+      }
+      .topic-card {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 20px;
+        margin-bottom: 12px;
+        border: 1px solid #e0e6ed;
+        border-radius: 8px;
+        text-decoration: none;
+        color: #333;
+        transition: background 0.2s;
+      }
+      .topic-card:hover {
+        background-color: #f8fafc;
+        border-color: #0066cc;
+      }
+      .status {
+        font-size: 14px;
+        font-weight: 600;
+        color: #888;
+      }
+      .status.passed {
+        color: #28a745;
+      }
+      .final-box {
+        margin-top: 30px;
+        padding: 20px;
+        background-color: #eef4fb;
+        border-radius: 8px;
+        text-align: center;
+      }
+      .btn.disabled {
+        background-color: #b0c4de;
+        pointer-events: none;
+        cursor: not-allowed;
+      }
+      .progress-bar {
+        margin-bottom: 20px;
+        font-weight: bold;
+        color: #0066cc;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Основы финансовой грамотности</h1>
+      <p>
+        Изучите 4 базовые темы и пройдите тесты в конце каждого раздела, чтобы
+        открыть доступ к итоговому экзамену.
+      </p>
+
+      <div class="progress-bar" id="progress-text">Пройдено тем: 0 из 4</div>
+
+      <div class="topic-list">
+        <a href="theeme-1.html" class="topic-card" data-topic="theeme1">
+          <span><strong>Тема 1.</strong> Личный бюджет и учет расходов</span>
+          <span class="status" id="status-theeme1">Не пройдено</span>
+        </a>
+
+        <a href="theeme-2.html" class="topic-card" data-topic="theeme2">
+          <span><strong>Тема 2.</strong> Финансовая подушка безопасности</span>
+          <span class="status" id="status-theeme2">Не пройдено</span>
+        </a>
+
+        <a href="theeme-3.html" class="topic-card" data-topic="theeme3">
+          <span><strong>Тема 3.</strong> Кредиты и кредитная нагрузка</span>
+          <span class="status" id="status-theeme3">Не пройдено</span>
+        </a>
+
+        <a href="theeme-4.html" class="topic-card" data-topic="theeme4">
+          <span><strong>Тема 4.</strong> Защита от финансовых мошенников</span>
+          <span class="status" id="status-theeme4">Не пройдено</span>
+        </a>
+      </div>
+
+      <div class="final-box">
+        <h3>Итоговый тест</h3>
+        <p id="final-hint">
+          Пройдите все 4 темы, чтобы разблокировать экзамен.
+        </p>
+        <a href="final-test.html" class="btn disabled" id="final-btn"
+          >Начать итоговый тест</a
+        >
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const themes = ['theeme1', 'theeme2', 'theeme3', 'theeme4'];
+        let passedCount = 0;
+
+        themes.forEach((theme) => {
+          if (localStorage.getItem(theme) === 'passed') {
+            passedCount++;
+            const statusEl = document.getElementById(`status-${theme}`);
+            if (statusEl) {
+              statusEl.textContent = '✅ Пройдено';
+              statusEl.classList.add('passed');
+            }
+          }
+        });
+
+        document.getElementById('progress-text').textContent =
+          `Пройдено тем: ${passedCount} из ${themes.length}`;
+
+        if (passedCount === themes.length) {
+          const finalBtn = document.getElementById('final-btn');
+          finalBtn.classList.remove('disabled');
+          document.getElementById('final-hint').textContent =
+            'Все темы изучены! Вы готовы к проверке знаний.';
+        }
+      });
+    </script>
+  </body>
+</html>

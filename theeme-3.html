@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тема 3. Кредиты и кредитная нагрузка</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .theory h2 {
+        color: #1e293b;
+        margin-top: 25px;
+        font-size: 20px;
+      }
+      .theory ul {
+        padding-left: 20px;
+      }
+      .theory li {
+        margin-bottom: 8px;
+      }
+      .highlight-box {
+        background-color: #f0f7ff;
+        border-left: 4px solid #0066cc;
+        padding: 15px 20px;
+        margin: 20px 0;
+        border-radius: 0 8px 8px 0;
+      }
+      .question label {
+        display: block;
+        padding: 8px 12px;
+        margin: 5px 0;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+      .question label:hover {
+        background-color: #f1f5f9;
+      }
+      .nav-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+      }
+      .next-btn {
+        text-decoration: none;
+        background-color: #28a745;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        font-weight: 500;
+      }
+      .next-btn:hover {
+        background-color: #218838;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a href="index.html" class="back-link">← Вернуться к списку тем</a>
+
+      <!-- Блок теории -->
+      <article class="theory">
+        <h1>Тема 3. Кредиты и кредитная нагрузка</h1>
+        <p>
+          <strong>Кредит</strong> — это полезный финансовый инструмент, если
+          использовать его с расчетом (например, для покупки жилья или развития
+          дела), но он легко превращается в долговую ловушку, если брать деньги
+          на импульсивные покупки и не считать реальную переплату.
+        </p>
+
+        <h2>1. Безопасная кредитная нагрузка (ПДН)</h2>
+        <p>
+          Показатель долговой нагрузки (ПДН) — это доля вашего ежемесячного
+          дохода, которая уходит на выплату всех кредитов и кредитных карт.
+        </p>
+        <ul>
+          <li>
+            <strong>Безопасный уровень — до 30% от дохода.</strong> При такой
+            нагрузке вы можете комфортно жить и продолжать формировать
+            накопления.
+          </li>
+          <li>
+            <strong>Критическая зона — выше 50%.</strong> Любая задержка
+            зарплаты или внезапная трата приведет к просрочкам и штрафам.
+          </li>
+        </ul>
+
+        <h2>2. Полная стоимость кредита (ПСК)</h2>
+        <p>
+          В рекламе банки часто указывают минимальную процентную ставку, которая
+          действует только при покупке дорогой страховки или платных подписок.
+          По закону банк обязан указать
+          <strong>полную стоимость кредита (ПСК)</strong> в процентах годовых и
+          в рублях в квадратной рамке в правом верхнем углу первой страницы
+          договора. Именно по ПСК нужно сравнивать предложения разных банков.
+        </p>
+
+        <h2>3. Как работает кредитная карта и грейс-период</h2>
+        <p>
+          <strong>Грейс-период (льготный период)</strong> — это срок, в течение
+          которого банк не начисляет проценты за покупки по кредитной карте
+          (обычно от 50 до 120 дней).
+        </p>
+        <ul>
+          <li>
+            Чтобы не платить проценты, нужно полностью погасить задолженность до
+            даты окончания льготного периода, а не вносить только «минимальный
+            платеж».
+          </li>
+          <li>
+            Снятие наличных и переводы с кредитной карты почти всегда отменяют
+            льготный период и облагаются высокой комиссией.
+          </li>
+        </ul>
+
+        <div class="highlight-box">
+          <strong>Правило досрочного погашения:</strong> Если у вас есть
+          свободные деньги и действующий кредит, выгоднее направить их на
+          досрочное погашение долга (особенно в первую половину срока кредита),
+          чем держать на вкладе под более низкий процент.
+        </div>
+      </article>
+
+      <!-- Блок теста -->
+      <section class="quiz-box">
+        <h2>Тест по теме 3</h2>
+        <p>
+          Ответьте правильно на все 3 вопроса, чтобы тема засчиталась как
+          пройденная.
+        </p>
+
+        <form id="quiz-form" data-topic="theeme3">
+          <div class="question">
+            <p>
+              <strong
+                >1. Какой уровень ежемесячных платежей по кредитам считается
+                финансово безопасным?</strong
+              >
+            </p>
+            <label
+              ><input type="radio" name="q1" value="0" /> До 70% от ежемесячного
+              дохода</label
+            >
+            <label
+              ><input type="radio" name="q1" value="1" /> Не более 30% от
+              ежемесячного дохода</label
+            >
+            <label
+              ><input type="radio" name="q1" value="0" /> Любой, если банк
+              одобрил заявку</label
+            >
+          </div>
+
+          <div class="question">
+            <p>
+              <strong
+                >2. На какой показатель в кредитном договоре нужно смотреть в
+                первую очередь, чтобы узнать реальную переплату с учетом всех
+                комиссий и услуг?</strong
+              >
+            </p>
+            <label
+              ><input type="radio" name="q2" value="0" /> На рекламную ставку в
+              заголовке</label
+            >
+            <label
+              ><input type="radio" name="q2" value="1" /> На полную стоимость
+              кредита (ПСК) в квадратной рамке на первой странице</label
+            >
+            <label
+              ><input type="radio" name="q2" value="0" /> На размер минимального
+              платежа</label
+            >
+          </div>
+
+          <div class="question">
+            <p>
+              <strong
+                >3. В чем главная особенность грейс-периода (льготного периода)
+                по кредитной карте?</strong
+              >
+            </p>
+            <label
+              ><input type="radio" name="q3" value="0" /> Банк прощает долг,
+              если не пользоваться картой полгода</label
+            >
+            <label
+              ><input type="radio" name="q3" value="1" /> Проценты не
+              начисляются, если полностью вернуть потраченную сумму до конца
+              льготного периода</label
+            >
+            <label
+              ><input type="radio" name="q3" value="0" /> Льготный период всегда
+              действует на снятие наличных в банкомате</label
+            >
+          </div>
+
+          <button type="submit" class="btn">Проверить ответы</button>
+        </form>
+
+        <div id="result" class="result-message"></div>
+      </section>
+
+      <!-- Нижняя навигация -->
+      <div class="nav-footer">
+        <a href="theeme-2.html" class="back-link">← Тема 2</a>
+        <a href="theeme-4.html" class="next-btn">Следующая тема →</a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
